@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Muslim Marriage Guide — A comprehensive video series by Muzz</title>
+  <meta name="description" content="A comprehensive video series to support Muslims looking for love. 3 modules, 25 instructors, 50 videos." />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Video Modal Overlay Styles -->
+  <style>
+    #video-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.85);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+    }
+    #video-modal-inner {
+      position: relative;
+      width: 90%;
+      max-width: 900px;
+      aspect-ratio: 16/9;
+      background: #000;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    #modal-iframe { width: 100%; height: 100%; border: none; }
+    #modal-close {
+      position: absolute;
+      top: -44px;
+      right: 0;
+      color: #fff;
+      font-size: 32px;
+      cursor: pointer;
+      line-height: 1;
+      background: none;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================
+     VIDEO MODAL (appears when a video is played)
+     ============================================================ -->
+<div id="video-modal" role="dialog" aria-modal="true" aria-label="Video player">
+  <div id="video-modal-inner">
+    <button id="modal-close" aria-label="Close video">&times;</button>
+    <iframe id="modal-iframe" allow="autoplay; fullscreen" allowfullscreen></iframe>
+  </div>
+</div>
+
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav class="nav">
+  <a href="index.html" class="nav-logo" aria-label="The Muslim Marriage Guide home">
+    <div class="nav-logo-text">
+      <span class="nav-logo-the">the</span>
+      <span class="nav-logo-mmg">MMG</span>
+    </div>
+    <span class="nav-logo-heart">♥</span>
+  </a>
+
+  <div class="nav-links">
+    <a href="#modules" class="nav-link">Modules</a>
+    <a href="#instructors" class="nav-link">Instructors</a>
+    <a href="#faq" class="nav-link">FAQs</a>
+    <a href="#module-1" class="nav-cta">
+      Start watching <span class="nav-cta-arrow">›</span>
+    </a>
+  </div>
+
+  <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav Drawer -->
+<div class="nav-mobile" id="nav-mobile">
+  <a href="#modules" class="nav-link">Modules</a>
+  <a href="#instructors" class="nav-link">Instructors</a>
+  <a href="#faq" class="nav-link">FAQs</a>
+  <a href="#module-1" class="btn-primary">Start watching</a>
+</div>
+
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero">
+  <p class="hero-eyebrow">
+    Brought to you by Muzz <span class="hero-eyebrow-heart">♥</span>
+  </p>
+  <h1 class="hero-title">
+    A comprehensive video series to support Muslims looking for love
+  </h1>
+</section>
+
+
+<!-- ============================================================
+     INTRO VIDEO + STATS
+     ============================================================ -->
+<section class="intro-video-section">
+  <!-- Intro video: click to play a YouTube placeholder -->
+  <div
+    class="intro-video-wrap"
+    data-video-id="hGl5bFrNiGw"
+    role="button"
+    tabindex="0"
+    aria-label="Play intro video"
+    style="cursor:pointer;"
+  >
+    <img
+      src="https://www.figma.com/api/mcp/asset/f873430e-4e23-4f14-9f02-2d32cd38be9d"
+      alt="The Muslim Marriage Guide intro video thumbnail"
+    />
+    <div class="intro-video-play">&#9654;</div>
+  </div>
+
+  <!-- Stats Bar (overlaps bottom of video) -->
+  <div class="stats-bar">
+    <div class="stat-item">
+      <span class="stat-number">3</span>
+      <span class="stat-label">modules</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">25</span>
+      <span class="stat-label">instructors</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">50</span>
+      <span class="stat-label">videos</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">300</span>
+      <span class="stat-label">minutes</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     OUR MISSION
+     ============================================================ -->
+<section class="mission">
+  <h2 class="section-title">Our mission</h2>
+  <p class="mission-text">
+    Muslims today are struggling to find a path to marriage. Whether it's navigating
+    family expectations, understanding Islamic principles of love, or simply knowing
+    where to begin — the journey can feel overwhelming.
+  </p>
+  <p class="mission-text">
+    The Muslim Marriage Guide brings together 25 of the world's leading Muslim scholars,
+    therapists, and relationship experts in one comprehensive video series. Covering
+    every stage of the journey — from self-discovery to marriage — this is the guide
+    we wish we'd had.
+  </p>
+  <p class="mission-text">Free. For every Muslim. Everywhere.</p>
+  <div class="mission-cta">
+    <a href="#module-1" class="btn-primary">Start watching &nbsp;›</a>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     IMAGE GALLERY STRIP
+     ============================================================ -->
+<section class="gallery-section" aria-hidden="true">
+  <div class="gallery-track">
+    <img class="gallery-img" src="https://i.pravatar.cc/200?img=1"  alt="" />
+    <img class="gallery-img" src="https://i.pravatar.cc/200?img=3"  alt="" />
+    <img class="gallery-img" src="https://i.pravatar.cc/200?img=5"  alt="" />
+    <img class="gallery-img" src="https://i.pravatar.cc/200?img=7"  alt="" />
+    <img class="gallery-img" src="https://i.pravatar.cc/200?img=9"  alt="" />
+    <img class="gallery-img" src="https://i.pravatar.cc/200?img=11" alt="" />
+    <img class="gallery-img" src="https://i.pravatar.cc/200?img=13" alt="" />
+    <img class="gallery-img" src="https://i.pravatar.cc/200?img=15" alt="" />
+    <img class="gallery-img" src="https://i.pravatar.cc/200?img=17" alt="" />
+    <img class="gallery-img" src="https://i.pravatar.cc/200?img=19" alt="" />
+    <img class="gallery-img" src="https://i.pravatar.cc/200?img=21" alt="" />
+    <img class="gallery-img" src="https://i.pravatar.cc/200?img=23" alt="" />
+  </div>
+</section>
+
+
+<!-- ============================================================
+     MODULES OVERVIEW (3 cards)
+     ============================================================ -->
+<section id="modules" class="modules-overview">
+  <h2 class="modules-overview-title section-title">What you'll learn</h2>
+  <div class="modules-grid">
+
+    <!-- Module 1 -->
+    <a href="module.html?id=1" class="module-card module-card-1">
+      <div class="module-card-header">
+        <span class="module-card-number">Module 01</span>
+        <h3 class="module-card-title">Pre-marriage essentials</h3>
+        <p class="module-card-desc">
+          Understand the Islamic foundations of marriage, how to prepare yourself,
+          and what to look for in a spouse.
+        </p>
+      </div>
+      <div class="module-card-footer">
+        <span class="module-card-link">Watch now &nbsp;›</span>
+      </div>
+    </a>
+
+    <!-- Module 2 -->
+    <a href="module.html?id=2" class="module-card module-card-2">
+      <div class="module-card-header">
+        <span class="module-card-number">Module 02</span>
+        <h3 class="module-card-title">Finding the right partner</h3>
+        <p class="module-card-desc">
+          Expert guidance on the search for a spouse — from family involvement
+          to compatibility, communication and red flags.
+        </p>
+      </div>
+      <div class="module-card-footer">
+        <span class="module-card-link">Watch now &nbsp;›</span>
+      </div>
+    </a>
+
+    <!-- Module 3 -->
+    <a href="module.html?id=3" class="module-card module-card-3">
+      <div class="module-card-header">
+        <span class="module-card-number">Module 03</span>
+        <h3 class="module-card-title">Getting and staying married</h3>
+        <p class="module-card-desc">
+          Everything you need to know about the nikah, building a thriving
+          marriage, and navigating challenges together.
+        </p>
+      </div>
+      <div class="module-card-footer">
+        <span class="module-card-link">Watch now &nbsp;›</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     EXPERTS / INSTRUCTORS
+     ============================================================ -->
+<section id="instructors" class="experts-section">
+  <div class="experts-header">
+    <h2 class="section-title">Learn from world-class Muslim scholars &amp; experts</h2>
+  </div>
+
+  <div class="experts-scroll">
+
+    <div class="instructor-card">
+      <img class="instructor-card-img" src="https://i.pravatar.cc/300?img=33" alt="Sheikh Omar Suleiman" />
+      <div class="instructor-card-body">
+        <p class="instructor-card-name">Sheikh Omar Suleiman</p>
+        <p class="instructor-card-bio">Founder of Yaqeen Institute, Islamic scholar and civil rights activist</p>
+      </div>
+    </div>
+
+    <div class="instructor-card">
+      <img class="instructor-card-img" src="https://i.pravatar.cc/300?img=25" alt="Dr. Aisha Khan" />
+      <div class="instructor-card-body">
+        <p class="instructor-card-name">Dr. Aisha Khan</p>
+        <p class="instructor-card-bio">Marriage counsellor and Islamic family law specialist</p>
+      </div>
+    </div>
+
+    <div class="instructor-card">
+      <img class="instructor-card-img" src="https://i.pravatar.cc/300?img=57" alt="Imam Khalid Latif" />
+      <div class="instructor-card-body">
+        <p class="instructor-card-name">Imam Khalid Latif</p>
+        <p class="instructor-card-bio">Executive Director of NYU Islamic Center, chaplain and speaker</p>
+      </div>
+    </div>
+
+    <div class="instructor-card">
+      <img class="instructor-card-img" src="https://i.pravatar.cc/300?img=45" alt="Dr. Fatima Malik" />
+      <div class="instructor-card-body">
+        <p class="instructor-card-name">Dr. Fatima Malik</p>
+        <p class="instructor-card-bio">Psychologist specialising in Muslim relationships and wellbeing</p>
+      </div>
+    </div>
+
+    <div class="instructor-card">
+      <img class="instructor-card-img" src="https://i.pravatar.cc/300?img=12" alt="Sheikh Yasir Qadhi" />
+      <div class="instructor-card-body">
+        <p class="instructor-card-name">Sheikh Yasir Qadhi</p>
+        <p class="instructor-card-bio">Dean of Academic Affairs at AlMaghrib Institute</p>
+      </div>
+    </div>
+
+    <div class="instructor-card">
+      <img class="instructor-card-img" src="https://i.pravatar.cc/300?img=48" alt="Ustadha Yasmin Mogahed" />
+      <div class="instructor-card-body">
+        <p class="instructor-card-name">Ustadha Yasmin Mogahed</p>
+        <p class="instructor-card-bio">Author of Reclaim Your Heart, international speaker and educator</p>
+      </div>
+    </div>
+
+    <div class="instructor-card">
+      <img class="instructor-card-img" src="https://i.pravatar.cc/300?img=62" alt="Mufti Ismail Menk" />
+      <div class="instructor-card-body">
+        <p class="instructor-card-name">Mufti Ismail Menk</p>
+        <p class="instructor-card-bio">Grand Mufti of Zimbabwe, widely followed global Islamic scholar</p>
+      </div>
+    </div>
+
+    <div class="instructor-card">
+      <img class="instructor-card-img" src="https://i.pravatar.cc/300?img=29" alt="Dr. Hassan Al-Turabi" />
+      <div class="instructor-card-body">
+        <p class="instructor-card-name">Dr. Hassan Mohammed</p>
+        <p class="instructor-card-bio">Clinical therapist and author on Muslim mental health</p>
+      </div>
+    </div>
+
+    <div class="instructor-card">
+      <img class="instructor-card-img" src="https://i.pravatar.cc/300?img=19" alt="Amina Suleman" />
+      <div class="instructor-card-body">
+        <p class="instructor-card-name">Amina Suleman</p>
+        <p class="instructor-card-bio">Relationship coach working with Muslim couples globally</p>
+      </div>
+    </div>
+
+    <div class="instructor-card">
+      <img class="instructor-card-img" src="https://i.pravatar.cc/300?img=53" alt="Gemma El-Sayyad" />
+      <div class="instructor-card-body">
+        <p class="instructor-card-name">Gemma El-Sayyad</p>
+        <p class="instructor-card-bio">Convert and founder of Sisters in Faith, writer and podcast host</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     WHO IS THIS FOR
+     ============================================================ -->
+<section class="who-section">
+  <div class="who-content">
+    <h2 class="who-title">Who is this for?</h2>
+    <p class="who-para">
+      Whether you're just starting to think about marriage, actively searching
+      for a spouse, or already married and want to strengthen your relationship —
+      this guide is for you.
+    </p>
+    <p class="who-para">
+      We've brought together expertise from across the Muslim world to help you
+      navigate every stage of the journey with confidence, knowledge, and
+      spiritual grounding.
+    </p>
+    <p class="who-para">
+      It doesn't matter where you're from, what community you belong to, or how
+      practising you are. This guide meets you where you are.
+    </p>
+  </div>
+
+  <div class="testimonials-col">
+    <div class="testimonial-bubble">
+      "Finally, a resource that actually understands the challenges Muslims face."
+    </div>
+    <div class="testimonial-bubble right">
+      "Sheikh Omar's talk on intentions completely changed my perspective."
+    </div>
+    <div class="testimonial-bubble">
+      "I've shared this with every single person I know looking for marriage."
+    </div>
+    <div class="testimonial-bubble right">
+      "The whole family watched it together — it sparked such good conversations."
+    </div>
+    <div class="testimonial-bubble">
+      "So well produced. You can tell how much care went into this."
+    </div>
+    <div class="testimonial-bubble right">
+      "Exactly what I needed."
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     MODULE 1 — PRE-MARRIAGE ESSENTIALS
+     ============================================================ -->
+<section id="module-1" class="module-section module-section-1">
+  <div class="module-section-fade-top"></div>
+  <div class="module-section-content">
+
+    <!-- Module Header + Featured Video -->
+    <div class="module-section-inner">
+      <div class="module-section-header">
+        <h2 class="module-section-title">Pre-marriage essentials</h2>
+        <a href="module.html?id=1" class="btn-primary">See all videos &nbsp;›</a>
+      </div>
+      <p class="module-section-desc">
+        This module covers the fundamentals every Muslim should know before beginning
+        the search for a spouse. From understanding your own values and intentions to
+        knowing what Islam teaches about the purpose of marriage.
+      </p>
+    </div>
+
+    <!-- Featured Video -->
+    <div class="video-featured video-thumb" data-video-id="hGl5bFrNiGw">
+      <div class="video-thumb-img" style="position:relative; border-radius: 16px 16px 0 0; overflow:hidden;">
+        <img src="https://www.figma.com/api/mcp/asset/9b14e925-3b65-4118-bd50-585e1b639b79" alt="Understanding the Significance of Marriage in Islam" />
+        <span class="video-thumb-duration">&#128336; 8 min</span>
+        <div class="video-thumb-play">&#9654;</div>
+      </div>
+      <div class="video-thumb-body">
+        <p class="video-thumb-title">Understanding the Significance of Marriage in Islam</p>
+        <div class="video-thumb-meta">
+          <img class="video-thumb-avatar" src="https://www.figma.com/api/mcp/asset/e17b7daa-0f49-4771-b993-bf2d10e4922b" alt="Sheikh Omar Suleiman" />
+          <span>By Sheikh Omar Suleiman</span>
+          <span>·</span>
+          <span>25k views</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Video Grid -->
+    <div class="videos-grid module-section-inner">
+      <h3 class="videos-grid-title">All videos in this module</h3>
+      <div class="videos-grid-items">
+
+        <!-- Video 1 -->
+        <div class="video-thumb" data-video-id="hGl5bFrNiGw">
+          <div class="video-thumb-img" style="position:relative; overflow:hidden;">
+            <img src="https://picsum.photos/seed/vid1/800/450" alt="The Role of Forgiveness in Muslim Relationships" />
+            <span class="video-thumb-duration">&#128336; 5 min</span>
+            <div class="video-thumb-play">&#9654;</div>
+          </div>
+          <div class="video-thumb-body">
+            <p class="video-thumb-title">The Role of Forgiveness in Muslim Relationships</p>
+            <div class="video-thumb-meta">
+              <img class="video-thumb-avatar" src="https://www.figma.com/api/mcp/asset/80289748-2786-49ba-98f0-81d4ec48f05b" alt="Dr. Aisha Khan" />
+              <span>By Dr. Aisha Khan</span> <span>·</span> <span>18k views</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 2 -->
+        <div class="video-thumb" data-video-id="hGl5bFrNiGw">
+          <div class="video-thumb-img" style="position:relative; overflow:hidden;">
+            <img src="https://picsum.photos/seed/vid2/800/450" alt="Understanding the Principles of Islamic Finance" />
+            <span class="video-thumb-duration">&#128336; 7 min</span>
+            <div class="video-thumb-play">&#9654;</div>
+          </div>
+          <div class="video-thumb-body">
+            <p class="video-thumb-title">Understanding the Principles of Islamic Finance in Marriage</p>
+            <div class="video-thumb-meta">
+              <img class="video-thumb-avatar" src="https://i.pravatar.cc/40?img=11" alt="" />
+              <span>By Omar Al-Farsi</span> <span>·</span> <span>9k views</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 3 -->
+        <div class="video-thumb" data-video-id="hGl5bFrNiGw">
+          <div class="video-thumb-img" style="position:relative; overflow:hidden;">
+            <img src="https://picsum.photos/seed/vid3/800/450" alt="Women in Leadership: An Islamic Perspective" />
+            <span class="video-thumb-duration">&#128336; 6 min</span>
+            <div class="video-thumb-play">&#9654;</div>
+          </div>
+          <div class="video-thumb-body">
+            <p class="video-thumb-title">Women in Leadership: An Islamic Perspective on Partnership</p>
+            <div class="video-thumb-meta">
+              <img class="video-thumb-avatar" src="https://i.pravatar.cc/40?img=23" alt="" />
+              <span>By Layla Jamil</span> <span>·</span> <span>14k views</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 4 -->
+        <div class="video-thumb" data-video-id="hGl5bFrNiGw">
+          <div class="video-thumb-img" style="position:relative; overflow:hidden;">
+            <img src="https://picsum.photos/seed/vid4/800/450" alt="The Importance of Charity in Islam" />
+            <span class="video-thumb-duration">&#128336; 9 min</span>
+            <div class="video-thumb-play">&#9654;</div>
+          </div>
+          <div class="video-thumb-body">
+            <p class="video-thumb-title">The Importance of Charity and Generosity in a Muslim Home</p>
+            <div class="video-thumb-meta">
+              <img class="video-thumb-avatar" src="https://i.pravatar.cc/40?img=57" alt="" />
+              <span>By Hassan McAuliff</span> <span>·</span> <span>31k views</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 5 — Coming Soon -->
+        <div class="video-thumb">
+          <div class="video-thumb-img" style="position:relative; overflow:hidden;">
+            <img src="https://picsum.photos/seed/vid5/800/450" alt="" />
+            <div class="video-thumb-coming">
+              <p class="coming-soon-label">Coming Soon</p>
+              <button class="btn-outline">&#128276; Remind me</button>
+            </div>
+          </div>
+          <div class="video-thumb-body coming-soon-body">
+            <p class="video-thumb-title">Navigating Identity: Muslims in the West</p>
+            <div class="video-thumb-meta">
+              <img class="video-thumb-avatar" src="https://i.pravatar.cc/40?img=34" alt="" />
+              <span>By Yasmin Nura</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video 6 — Coming Soon -->
+        <div class="video-thumb">
+          <div class="video-thumb-img" style="position:relative; overflow:hidden;">
+            <img src="https://picsum.photos/seed/vid6/800/450" alt="" />
+            <div class="video-thumb-coming">
+              <p class="coming-soon-label">Coming Soon</p>
+              <button class="btn-outline">&#128276; Remind me</button>
+            </div>
+          </div>
+          <div class="video-thumb-body coming-soon-body">
+            <p class="video-thumb-title">Islamic Teachings on Environmental Stewardship</p>
+            <div class="video-thumb-meta">
+              <img class="video-thumb-avatar" src="https://i.pravatar.cc/40?img=42" alt="" />
+              <span>By Tariqur Rasul</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.videos-grid-items -->
+    </div><!-- /.videos-grid -->
+
+  </div><!-- /.module-section-content -->
+</section><!-- /#module-1 -->
+
+
+<!-- ============================================================
+     MODULE 2 — FINDING THE RIGHT PARTNER
+     ============================================================ -->
+<section id="module-2" class="module-section module-section-2 module-locked">
+  <div class="module-section-fade-top"></div>
+  <div class="module-section-content">
+
+    <div class="module-section-inner">
+      <div class="module-section-header">
+        <h2 class="module-section-title">Finding the right partner</h2>
+        <a href="module.html?id=2" class="btn-primary">See all videos &nbsp;›</a>
+      </div>
+      <p class="module-section-desc">
+        Guidance from leading scholars and therapists on how to approach the
+        search for a spouse — with wisdom, patience and the right intentions.
+      </p>
+    </div>
+
+    <div class="video-featured video-thumb" data-video-id="hGl5bFrNiGw">
+      <div class="video-thumb-img" style="position:relative; border-radius: 16px 16px 0 0; overflow:hidden;">
+        <img src="https://picsum.photos/seed/mod2/800/450" alt="Finding the Right Partner" />
+        <span class="video-thumb-duration">&#128336; 10 min</span>
+        <div class="video-thumb-play">&#9654;</div>
+      </div>
+      <div class="video-thumb-body">
+        <p class="video-thumb-title">The Role of Family in Muslim Marriages</p>
+        <div class="video-thumb-meta">
+          <img class="video-thumb-avatar" src="https://i.pravatar.cc/40?img=57" alt="" />
+          <span>By Imam Khalid Latif</span> <span>·</span> <span>12k views</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     MODULE 3 — GETTING AND STAYING MARRIED
+     ============================================================ -->
+<section id="module-3" class="module-section module-section-3 module-locked">
+  <div class="module-section-fade-top"></div>
+  <div class="module-section-content">
+
+    <div class="module-section-inner">
+      <div class="module-section-header">
+        <h2 class="module-section-title">Getting and staying married</h2>
+        <a href="module.html?id=3" class="btn-primary">See all videos &nbsp;›</a>
+      </div>
+      <p class="module-section-desc">
+        From the nikah to navigating day-to-day married life. Learn the tools
+        to build a thriving, loving, and spiritually grounded marriage.
+      </p>
+    </div>
+
+    <div class="video-featured video-thumb" data-video-id="hGl5bFrNiGw">
+      <div class="video-thumb-img" style="position:relative; border-radius: 16px 16px 0 0; overflow:hidden;">
+        <img src="https://picsum.photos/seed/mod3/800/450" alt="Getting and staying married" />
+        <span class="video-thumb-duration">&#128336; 12 min</span>
+        <div class="video-thumb-play">&#9654;</div>
+      </div>
+      <div class="video-thumb-body">
+        <p class="video-thumb-title">Conflict Resolution: Navigating Challenges in Muslim Marriages</p>
+        <div class="video-thumb-meta">
+          <img class="video-thumb-avatar" src="https://i.pravatar.cc/40?img=45" alt="" />
+          <span>By Dr. Fatima Malik</span> <span>·</span> <span>22k views</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     NEWSLETTER SIGNUP
+     ============================================================ -->
+<section style="padding: 64px var(--page-x); background: #FAFAFA;">
+  <div class="newsletter">
+    <div class="newsletter-content">
+      <h2 class="newsletter-title">
+        Get notified when new videos drop
+      </h2>
+      <form class="newsletter-form" id="newsletter-form" novalidate>
+        <input
+          class="newsletter-input"
+          type="email"
+          placeholder="Enter your email"
+          aria-label="Email address"
+          required
+        />
+        <button type="submit" class="btn-primary" style="align-self: flex-start;">
+          Subscribe &nbsp;›
+        </button>
+      </form>
+    </div>
+    <div class="newsletter-image">
+      <img
+        src="https://i.pravatar.cc/400?img=35"
+        alt="Muslim couple happy"
+        style="width:100%; height:100%; object-fit:cover;"
+      />
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FEATURED VIDEOS STRIP
+     ============================================================ -->
+<section class="featured-videos">
+  <div class="featured-videos-header">
+    <h2 class="section-title">Popular videos</h2>
+  </div>
+  <div class="featured-videos-scroll">
+
+    <div class="video-thumb" data-video-id="hGl5bFrNiGw">
+      <div class="video-thumb-img" style="position:relative; overflow:hidden;">
+        <img src="https://picsum.photos/seed/feat1/800/450" alt="" />
+        <span class="video-thumb-duration">&#128336; 8 min</span>
+        <div class="video-thumb-play">&#9654;</div>
+      </div>
+      <div class="video-thumb-body">
+        <p class="video-thumb-title">Understanding the Significance of Marriage in Islam</p>
+        <div class="video-thumb-meta">
+          <img class="video-thumb-avatar" src="https://i.pravatar.cc/40?img=33" alt="" />
+          <span>Sheikh Omar Suleiman</span> <span>·</span> <span>25k views</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-thumb" data-video-id="hGl5bFrNiGw">
+      <div class="video-thumb-img" style="position:relative; overflow:hidden;">
+        <img src="https://picsum.photos/seed/feat2/800/450" alt="" />
+        <span class="video-thumb-duration">&#128336; 6 min</span>
+        <div class="video-thumb-play">&#9654;</div>
+      </div>
+      <div class="video-thumb-body">
+        <p class="video-thumb-title">The Impact of Ramadan on Community Spirit and Marriage</p>
+        <div class="video-thumb-meta">
+          <img class="video-thumb-avatar" src="https://i.pravatar.cc/40?img=45" alt="" />
+          <span>Dr. Fatima Malik</span> <span>·</span> <span>31k views</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-thumb" data-video-id="hGl5bFrNiGw">
+      <div class="video-thumb-img" style="position:relative; overflow:hidden;">
+        <img src="https://picsum.photos/seed/feat3/800/450" alt="" />
+        <span class="video-thumb-duration">&#128336; 11 min</span>
+        <div class="video-thumb-play">&#9654;</div>
+      </div>
+      <div class="video-thumb-body">
+        <p class="video-thumb-title">Exploring Islamic Art and Culture in the Family Home</p>
+        <div class="video-thumb-meta">
+          <img class="video-thumb-avatar" src="https://i.pravatar.cc/40?img=53" alt="" />
+          <span>Gemma El-Sayyad</span> <span>·</span> <span>9k views</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-thumb" data-video-id="hGl5bFrNiGw">
+      <div class="video-thumb-img" style="position:relative; overflow:hidden;">
+        <img src="https://picsum.photos/seed/feat4/800/450" alt="" />
+        <span class="video-thumb-duration">&#128336; 7 min</span>
+        <div class="video-thumb-play">&#9654;</div>
+      </div>
+      <div class="video-thumb-body">
+        <p class="video-thumb-title">Mental Health Awareness in Muslim Communities</p>
+        <div class="video-thumb-meta">
+          <img class="video-thumb-avatar" src="https://i.pravatar.cc/40?img=29" alt="" />
+          <span>Dr. Hassan Mohammed</span> <span>·</span> <span>37k views</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-thumb" data-video-id="hGl5bFrNiGw">
+      <div class="video-thumb-img" style="position:relative; overflow:hidden;">
+        <img src="https://picsum.photos/seed/feat5/800/450" alt="" />
+        <span class="video-thumb-duration">&#128336; 5 min</span>
+        <div class="video-thumb-play">&#9654;</div>
+      </div>
+      <div class="video-thumb-body">
+        <p class="video-thumb-title">The Significance of Salah in Daily Family Life</p>
+        <div class="video-thumb-meta">
+          <img class="video-thumb-avatar" src="https://i.pravatar.cc/40?img=19" alt="" />
+          <span>Amina Suleman</span> <span>·</span> <span>16k views</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FAQ
+     ============================================================ -->
+<section id="faq" class="faq-section">
+  <h2 class="section-title" style="text-align:center; margin-bottom:40px;">FAQs</h2>
+
+  <div class="faq-list">
+
+    <div class="faq-item open">
+      <button class="faq-question" aria-expanded="true">
+        <span class="faq-question-text">What is the Muslim Marriage Guide?</span>
+        <span class="faq-toggle">&#8743;</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          The Muslim Marriage Guide is a free, comprehensive video series created by Muzz — the world's largest Muslim marriage app — bringing together leading Islamic scholars, therapists, and relationship experts to guide Muslims through every stage of the journey to marriage.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-question-text">Who created the Muslim Marriage Guide?</span>
+        <span class="faq-toggle">&#8743;</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          The Muslim Marriage Guide was created by Muzz, in partnership with a team of 25 world-renowned Islamic scholars, relationship therapists, and community leaders from across the globe.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-question-text">When will all of the videos be released?</span>
+        <span class="faq-toggle">&#8743;</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          We're releasing new videos on a rolling basis. Subscribe to our newsletter to get notified as soon as each new video drops.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-question-text">Are the videos available for free?</span>
+        <span class="faq-toggle">&#8743;</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          Yes — completely free. Every single video in the Muslim Marriage Guide is available at no cost. We believe every Muslim deserves access to this guidance.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-question-text">Do I need to subscribe to watch the videos?</span>
+        <span class="faq-toggle">&#8743;</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          No subscription required. Simply visit this website and start watching. You may sign up to our mailing list to receive updates, but it's entirely optional.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-question-text">Is there a cost associated with viewing the videos?</span>
+        <span class="faq-toggle">&#8743;</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          There is absolutely no cost to watch any of the videos. This is a gift from Muzz to the Muslim community.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-question-text">Can I watch the videos without any payment?</span>
+        <span class="faq-toggle">&#8743;</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          Yes. No payment, no account, no subscription — just click and watch.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-question-text">Are the video lessons free of charge?</span>
+        <span class="faq-toggle">&#8743;</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          Yes, all video lessons are completely free of charge. We want as many Muslims as possible to benefit from this series.
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false">
+        <span class="faq-question-text">Is there a subscription fee for accessing the videos?</span>
+        <span class="faq-toggle">&#8743;</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          No subscription fee, ever. The Muslim Marriage Guide will always be free to access.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FOOTER — SEO BAR
+     ============================================================ -->
+<footer>
+  <div class="footer-seo">
+    <div class="footer-seo-inner">
+
+      <div class="footer-seo-col">
+        <div class="footer-seo-col-title">
+          <a href="module.html?id=1">Pre-marriage essentials</a>
+          <span>›</span>
+        </div>
+        <a class="footer-seo-link" href="video.html">Navigating Love: A Muslim's Guide to Marriage</a>
+        <a class="footer-seo-link" href="video.html">Building a Strong Foundation: Essentials for Muslim Couples</a>
+        <a class="footer-seo-link" href="video.html">Cultural Insights: Understanding Muslim Marriage Traditions</a>
+        <a class="footer-seo-link" href="video.html">Finding Your Match: Tips for Muslim Singles</a>
+      </div>
+
+      <div class="footer-seo-col">
+        <div class="footer-seo-col-title">
+          <a href="module.html?id=2">Finding the right partner</a>
+          <span>›</span>
+        </div>
+        <a class="footer-seo-link" href="video.html">The Role of Family in Muslim Marriages: A Comprehensive Guide</a>
+        <a class="footer-seo-link" href="video.html">Preparing for Marriage: Key Steps for Muslim Couples</a>
+        <a class="footer-seo-link" href="video.html">Love and Faith: The Spiritual Aspects of Muslim Marriage</a>
+        <a class="footer-seo-link" href="video.html">Communication in Marriage: A Guide for Muslim Couples</a>
+      </div>
+
+      <div class="footer-seo-col">
+        <div class="footer-seo-col-title">
+          <a href="module.html?id=3">Getting and staying married</a>
+          <span>›</span>
+        </div>
+        <a class="footer-seo-link" href="video.html">Conflict Resolution: Navigating Challenges in Muslim Marriages</a>
+        <a class="footer-seo-link" href="video.html">Celebrating Love: Muslim Wedding Traditions and Customs</a>
+        <a class="footer-seo-link" href="video.html">The Importance of Compatibility in Muslim Marriages</a>
+        <a class="footer-seo-link" href="video.html">Financial Planning for Muslim Couples: A Practical Guide</a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER MAIN -->
+  <div class="footer-main">
+    <div class="footer-main-inner">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div>
+          <p class="footer-brand-name">the muslim<br>marriage guide</p>
+          <p class="footer-by-muzz">by muzz ♥</p>
+        </div>
+        <div class="footer-socials">
+          <!-- Social icons as Unicode/emoji fallbacks — replace with SVG icons for production -->
+          <a href="#" class="footer-social-icon" aria-label="Instagram" style="font-size:20px; color:white; text-decoration:none;">📷</a>
+          <a href="#" class="footer-social-icon" aria-label="TikTok"    style="font-size:20px; color:white; text-decoration:none;">🎵</a>
+          <a href="#" class="footer-social-icon" aria-label="Facebook"  style="font-size:20px; color:white; text-decoration:none;">📘</a>
+          <a href="#" class="footer-social-icon" aria-label="Twitter/X" style="font-size:20px; color:white; text-decoration:none;">🐦</a>
+          <a href="#" class="footer-social-icon" aria-label="YouTube"   style="font-size:20px; color:white; text-decoration:none;">▶</a>
+        </div>
+        <p class="footer-copyright">© 2025 Muzz. All rights reserved.</p>
+      </div>
+
+      <!-- Links -->
+      <div class="footer-links">
+        <div>
+          <p class="footer-col-title">Product</p>
+          <a class="footer-col-link" href="#modules">Modules</a>
+          <a class="footer-col-link" href="#instructors">Instructors</a>
+          <a class="footer-col-link" href="#faq">FAQs</a>
+        </div>
+        <div>
+          <p class="footer-col-title">Legal</p>
+          <a class="footer-col-link" href="#">Terms</a>
+          <a class="footer-col-link" href="#">Privacy Policy</a>
+          <a class="footer-col-link" href="#">Cookies</a>
+        </div>
+        <div>
+          <p class="footer-app-title">Get married on Muzz</p>
+          <div class="footer-app-buttons">
+            <a class="footer-app-btn" href="https://apps.apple.com" target="_blank" rel="noopener">
+              <img src="https://www.figma.com/api/mcp/asset/376e5f77-3e72-453b-88db-c7f3cc4c7490" alt="Download on the App Store" />
+            </a>
+            <a class="footer-app-btn" href="https://play.google.com" target="_blank" rel="noopener">
+              <img src="https://www.figma.com/api/mcp/asset/95c07762-cd68-4209-b3a0-6aa11efa7837" alt="Get it on Google Play" />
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
