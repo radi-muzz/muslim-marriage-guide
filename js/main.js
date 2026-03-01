@@ -83,9 +83,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeVideo(); });
 
-  // Attach to all play-trigger elements
+  // Intro video opens in modal; video-thumb cards navigate to the video page
   document.querySelectorAll('[data-video-id]').forEach(el => {
-    el.addEventListener('click', () => openVideo(el.dataset.videoId));
+    if (el.classList.contains('intro-video-wrap')) {
+      el.addEventListener('click', () => openVideo(el.dataset.videoId));
+    } else {
+      el.style.cursor = 'pointer';
+      el.addEventListener('click', () => { window.location.href = 'video.html'; });
+    }
+  });
+
+  // Instructor cards navigate to the instructor page
+  document.querySelectorAll('.instructor-card').forEach(card => {
+    card.addEventListener('click', () => { window.location.href = 'instructor.html'; });
   });
 
   /* ----------------------------------------------------------
